@@ -1,0 +1,107 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Rajdhani', sans-serif;
+    background: radial-gradient(circle, #173b55, #06111e);
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+}
+
+header {
+    background: #071522;
+    padding: 25px;
+    border-bottom: 3px solid #52e4ee;
+}
+
+h1 {
+    color: #52e4ee;
+    font-size: 32px;
+}
+
+main {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+section {
+    background: #10283d;
+    border: 1px solid #52e4ee;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 0 20px #52e4ee33;
+}
+
+h2 {
+    color: #52e4ee;
+}
+
+p {
+    font-size: 19px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    background: #061522;
+    color: white;
+    border: 1px solid #52e4ee;
+    border-radius: 6px;
+    font-size: 17px;
+}
+
+button {
+    background: #52e4ee;
+    color: #061522;
+    border: none;
+    padding: 13px 22px;
+    margin: 8px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: white;
+    transform: scale(1.03);
+}
+
+.painel {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background: #071522;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+#desafio {
+    background: #071522;
+    padding: 20px;
+    border-left: 4px solid #52e4ee;
+    margin: 20px 0;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+#feedback {
+    font-weight: bold;
+    color: #75f0b2;
+}
+
+#dica {
+    color: #ffc66d;
+}
+
+.oculto {
+    display: none;
+}

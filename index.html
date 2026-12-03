@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operação Zero Absoluto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🧪 OPERAÇÃO ZERO ABSOLUTO</h1>
+    <p>Escape Room Científico - 3º Ano do Ensino Médio</p>
+</header>
+
+<main>
+    <section id="inicio">
+        <h2>O laboratório está em perigo!</h2>
+        <p>
+            Você tem 45 minutos para resolver os desafios
+            de Química e Matemática e escapar do laboratório.
+        </p>
+
+        <input id="nomeEquipe"
+               type="text"
+               placeholder="Nome da equipe">
+
+        <button onclick="iniciarJogo()">
+            INICIAR MISSÃO
+        </button>
+    </section>
+
+    <section id="jogo" class="oculto">
+        <div class="painel">
+            <p>Equipe: <span id="equipe"></span></p>
+            <p>Tempo: <span id="tempo">45:00</span></p>
+            <p>Pontuação: <span id="pontos">1000</span></p>
+        </div>
+
+        <h2 id="tituloSala"></h2>
+        <p id="historia"></p>
+
+        <div id="desafio"></div>
+
+        <input id="resposta"
+               type="text"
+               placeholder="Digite sua resposta">
+
+        <button onclick="verificarResposta()">
+            DESBLOQUEAR
+        </button>
+
+        <button onclick="mostrarDica()">
+            SOLICITAR DICA (-50 pontos)
+        </button>
+
+        <p id="feedback"></p>
+        <p id="dica"></p>
+    </section>
+
+    <section id="final" class="oculto">
+        <h2>MISSÃO ENCERRADA!</h2>
+        <p id="resultado"></p>
+        <button onclick="location.reload()">
+            JOGAR NOVAMENTE
+        </button>
+    </section>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>
